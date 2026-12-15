@@ -22,7 +22,7 @@ A lightweight recursive website crawler built with Node.js.
 ## Usage
 
 ```bash
-node site-crawl.mjs https://example.com
+node site-crawl.mjs https://at6.nekoweb.org
 ```
 
 ### Options
@@ -38,7 +38,7 @@ node site-crawl.mjs https://example.com
 Example:
 
 ```bash
-node site-crawl.mjs https://example.com --depth 3 --limit 50 --delay 2
+node site-crawl.mjs https://at6.nekoweb.org --depth 3 --limit 50 --delay 2
 ```
 
 ## Reports
